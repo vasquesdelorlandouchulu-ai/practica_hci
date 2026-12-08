@@ -1,0 +1,12 @@
+ESTRUCTURA (todos los archivos juntos, sin carpetas):
+  index.html      Pantalla 1 (debe llamarse así, en minúsculas)
+  pantalla2.html  Pantalla 2
+  pantalla3.html  Pantalla 3
+  styles.css      Estilos y paleta 60-30-10
+  script.js       Simulaciones de IA y botones
+
+CÓMO USARLO:
+  1. Descomprime el ZIP en una carpeta.
+  2. Abre index.html con doble clic para probarlo.
+  3. En GitHub: Add file > Upload files y arrastra los 5 archivos
+     (no el ZIP ni la carpeta que los contiene).

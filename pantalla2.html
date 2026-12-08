@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Segmento 2 - Conecta Empleo</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><strong>Conecta Empleo</strong>
+<nav>
+<a href="index.html">Segmento 1</a>
+<a href="pantalla2.html" class="activo">Segmento 2</a>
+<a href="pantalla3.html">Segmento 3</a>
+</nav></header>
+<main>
+<h1>Comparar ofertas</h1>
+<p class="segmento">Segmento 2: profesionales con experiencia</p>
+
+<table>
+  <thead><tr><th>Criterio</th><th>Empleo A</th><th>Empleo B</th></tr></thead>
+  <tbody>
+    <tr id="fila-sueldo"><td>Sueldo</td><td>S/ 4,500</td><td>S/ 5,200</td></tr>
+    <tr id="fila-ubicacion"><td>Ubicación</td><td>Lima</td><td>Remoto</td></tr>
+    <tr id="fila-beneficios"><td>Beneficios</td><td>Seguro de salud</td><td>Bonos</td></tr>
+    <tr id="fila-requisitos"><td>Requisitos</td><td class="ok">Cumples todos</td><td class="falta">Falta 1: inglés</td></tr>
+  </tbody>
+</table>
+
+<section class="ia">
+  <span class="etiqueta-ia">Generado por IA</span>
+  <h2>Resumen</h2>
+  <p>El empleo A paga menos; el empleo B es remoto.</p>
+  <button class="btn sec" data-alternar="fuente">Ver oferta original</button>
+  <button class="btn sec" data-alternar="criterios">Editar criterios</button>
+  <p id="fuente" class="dato oculto">Fuente: la publicación original de cada oferta (enlace simulado).</p>
+  <div id="criterios" class="aviso oculto">
+    <label><input type="checkbox" class="criterio" data-fila="fila-sueldo" checked> Sueldo</label>
+    <label><input type="checkbox" class="criterio" data-fila="fila-ubicacion" checked> Ubicación</label>
+    <label><input type="checkbox" class="criterio" data-fila="fila-beneficios" checked> Beneficios</label>
+  </div>
+  <p class="dato">La IA no envía postulaciones sin tu confirmación.</p>
+</section>
+
+<section class="tarjeta">
+  <button class="btn accion" id="btn-enviar">Enviar currículum</button>
+  <div id="confirmar" class="aviso oculto">
+    <p>¿Confirmas el envío de tu currículum?</p>
+    <button class="btn" id="btn-si">Sí, enviar</button>
+    <button class="btn sec" id="btn-no">No</button>
+  </div>
+  <p id="estado" class="estado">Estado: aún no enviado.</p>
+</section>
+<p class="nota">Página de ejemplo para practicar. Cambia los textos por los de tu diseño.</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

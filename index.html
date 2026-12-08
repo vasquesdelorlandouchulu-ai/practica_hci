@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Segmento 1 - Conecta Empleo</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><strong>Conecta Empleo</strong>
+<nav>
+<a href="index.html" class="activo">Segmento 1</a>
+<a href="pantalla2.html">Segmento 2</a>
+<a href="pantalla3.html">Segmento 3</a>
+</nav></header>
+<main>
+<h1>Talleres y postulaciones</h1>
+<p class="segmento">Segmento 1: estudiantes universitarios y recién egresados</p>
+
+<section class="tarjeta">
+  <h2>Taller: Excel avanzado</h2>
+  <p class="dato">S/ 80, 6 horas, 85 % de similitud con tu carrera</p>
+  <button class="btn" id="btn-inscribir">Inscribirme</button>
+  <p id="msg-taller" class="estado oculto"></p>
+</section>
+
+<section class="tarjeta">
+  <h2>Practicante de Datos</h2>
+  <span class="plazo">Cierra en 3 días</span><br>
+  <button class="btn accion" id="btn-postular">Postular</button>
+  <p id="msg-postular" class="estado oculto"></p>
+</section>
+
+<section class="ia">
+  <span class="etiqueta-ia">Generado por IA</span>
+  <h2>Asistente: ¿qué no entiendes de la oferta?</h2>
+  <button class="btn" id="btn-explicar">Explicar con IA</button>
+  <button class="btn sec" id="btn-reintentar">Reintentar</button>
+  <button class="btn sec" data-alternar="original">Ver texto original</button>
+  <p id="original" class="dato oculto">Texto original de la oferta: experiencia en procesos ETL y modelado dimensional.</p>
+  <p id="respuesta" class="aviso oculto"></p>
+</section>
+<p class="nota">Página de ejemplo para practicar. Cambia los textos por los de tu diseño.</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Segmento 3 - Conecta Empleo</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><strong>Conecta Empleo</strong>
+<nav>
+<a href="index.html">Segmento 1</a>
+<a href="pantalla2.html">Segmento 2</a>
+<a href="pantalla3.html" class="activo">Segmento 3</a>
+</nav></header>
+<main>
+<h1>Sectores para ti</h1>
+<p class="segmento">Segmento 3: personas que desean cambiar de sector laboral</p>
+
+<section class="ia" id="sector1">
+  <span class="etiqueta-ia">Sugerido por IA</span>
+  <h2>Sector: Capacitación</h2>
+  <p class="dato">Similitud: 80 %. Coincide con tus habilidades de comunicación y organización.</p>
+  <p><strong>Te falta:</strong> diseño de cursos.</p>
+  <button class="btn" data-alternar="detalle">Ver sector</button>
+  <button class="btn sec" id="btn-no-interesa">No me interesa</button>
+  <p id="detalle" class="aviso oculto">Puesto de ejemplo: tutor de capacitación en una empresa.</p>
+</section>
+
+<p id="msg-sector" class="aviso oculto">Listo, no te sugeriremos este sector. <button class="btn sec" id="btn-deshacer">Deshacer</button></p>
+
+<section class="ia">
+  <span class="etiqueta-ia">Sugerido por IA</span>
+  <h2>Sector: Atención al cliente</h2>
+  <p class="dato">Similitud: 72 %</p>
+</section>
+
+<button class="btn" data-alternar="intereses">Editar intereses</button>
+<div id="intereses" class="aviso oculto">
+  <label><input type="checkbox" checked> Capacitación</label>
+  <label><input type="checkbox" checked> Atención al cliente</label>
+  <label><input type="checkbox"> Tecnología</label>
+  <p class="dato">Al cambiar tus intereses, las sugerencias se actualizan (simulación).</p>
+</div>
+<p class="nota">Página de ejemplo para practicar. Cambia los textos por los de tu diseño.</p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
